@@ -1239,6 +1239,9 @@ async def _fetch_validation_content(
 def _get_source_name(source: ProxySourceConfig) -> str:
     """Extract a readable name from a source URL."""
     url = str(source.url)
+    if "github-proxy-list.shawty.club" in url:
+        filename = url.split("/")[-1].replace(".txt", "").upper()
+        return f"Tsprnay/Proxy-lists ({filename})"
     if "github" in url.lower():
         # Extract repo name from GitHub raw URL
         parts = url.split("/")
