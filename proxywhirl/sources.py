@@ -472,24 +472,24 @@ GITHUB_DPANGESTUW_SOCKS5 = ProxySourceConfig(
 
 # Tsprnay/Proxy-lists - Extremely large proxy lists (100k+ each)
 GITHUB_TSPRNAY_HTTP = ProxySourceConfig(
-    url="https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/http.txt",
+    url="https://github-proxy-list.shawty.club/http.txt",
     format="plain_text",
 )
 
 GITHUB_TSPRNAY_HTTPS = ProxySourceConfig(
-    url="https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/https.txt",
+    url="https://github-proxy-list.shawty.club/https.txt",
     format="plain_text",
     protocol="https",
 )
 
 GITHUB_TSPRNAY_SOCKS4 = ProxySourceConfig(
-    url="https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks4.txt",
+    url="https://github-proxy-list.shawty.club/socks4.txt",
     format="plain_text",
     protocol="socks4",
 )
 
 GITHUB_TSPRNAY_SOCKS5 = ProxySourceConfig(
-    url="https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks5.txt",
+    url="https://github-proxy-list.shawty.club/socks5.txt",
     format="plain_text",
     protocol="socks5",
 )
